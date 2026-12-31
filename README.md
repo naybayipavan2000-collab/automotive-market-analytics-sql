@@ -8,7 +8,7 @@
 
 ## Project overview
 
-This project explores a CarDekho used-car dataset to understand inventory composition by vehicle year and fuel type. It translates 13 dealership and management questions into reproducible MySQL queries, covering inventory volume, fuel distribution, year-level segmentation and targeted record retrieval.
+This project explores used-car records stored in the MySQL database `automotive_analytics_db` and table `cardata` to understand inventory composition by vehicle year and fuel type. It translates 13 dealership and management questions into reproducible MySQL queries, covering inventory volume, fuel distribution, year-level segmentation and targeted record retrieval.
 
 The project is a self-directed analytics portfolio exercise, not an employer production system. Counts represent dataset **records**; they are not verified unique vehicles, sales transactions or current live inventory.
 
@@ -29,7 +29,7 @@ The analytical workflow is deliberately read-only after an initial CSV import.
 
 ```mermaid
 flowchart LR
-  A[CarDekho CSV] --> B[Import into MySQL]
+  A[Used-car CSV] --> B[automotive_analytics_db / cardata]
   B --> C[Inspect columns and quality]
   C --> D[13 business queries]
   D --> E[Inventory and fuel insights]
@@ -38,7 +38,7 @@ flowchart LR
 
 ## Reproducible results preview
 
-The included **12-row synthetic demo** makes the project reproducible without redistributing the original CarDekho CSV. These example outputs are fictional, not market statistics.
+The included **12-row synthetic demo** makes the project reproducible without redistributing the original used-car CSV. These example outputs are fictional, not market statistics.
 
 | Metric | Demo result |
 |---|---:|
@@ -82,7 +82,7 @@ See the [year-wise output](results/demo_year_counts.csv), [fuel distribution out
 
 1. Open MySQL Workbench and connect to MySQL 8.0.
 2. Run `sql/01_setup.sql`.
-3. Right-click the database schema, choose **Table Data Import Wizard**, and import your CarDekho CSV as a table named `cardata`. Ensure `year` is a numeric year and `fuel` is text. If `cardata` already exists, do not re-import or overwrite it.
+3. Right-click the database schema, choose **Table Data Import Wizard**, and import your used-car CSV as a table named `cardata`. Ensure `year` is a numeric year and `fuel` is text. If `cardata` already exists, do not re-import or overwrite it.
 4. Run `USE automotive_analytics_db;` then `sql/02_data_quality.sql`. Inspect the schema and quality results.
 5. Run `sql/03_business_analysis.sql` and export aggregate result grids as CSV or screenshots.
 6. Confirm results against your data before reporting findings.
