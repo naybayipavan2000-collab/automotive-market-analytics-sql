@@ -1,7 +1,7 @@
 # Automotive Market Analytics | Analysis report
 
 ## Objective
-Analyze used-car inventory composition by vehicle year and fuel type, using 13 read-only business queries. The original CarDekho CSV is not bundled; independently verified original-data findings are therefore not claimed.
+Analyze used-car inventory composition by vehicle year and fuel type, using 13 read-only business queries against `automotive_analytics_db.cardata`. The original used-car CSV is not bundled; independently verified original-data findings are therefore not claimed.
 
 ## Reproducible example
 The fictional 12-row demo includes 4 records from 2020 (2 petrol, 1 diesel, 1 CNG). Petrol accounts for 50% of that year's demo records. Ten records fall in 2015–2023 inclusive. The demo has no year groups above 100 records, so the separate 274-row automated test covers the 50-, 100- and 101-record boundaries.
