@@ -1,0 +1,15 @@
+# Do not commit passwords, local connection files, or raw imported data.
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.mwb
+*.mwb.bak
+__pycache__/
+*.pyc
+data/*
+!data/README.md
+results/private/
+.DS_Store
+Thumbs.db
