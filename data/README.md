@@ -1,10 +1,10 @@
 # Dataset
 
-The original CSV was not provided with the SQL script. The project was described as a CarDekho used-car analysis. No actual CarDekho records are bundled or represented by the synthetic demo.
+The analysis uses the MySQL database `automotive_analytics_db` and table `cardata`. The original used-car CSV was not provided with the SQL script. No original records are bundled or represented by the synthetic demo.
 
 ## Source details to confirm before redistributing the CSV
 
-- Dataset title: CarDekho used-car dataset (exact title to confirm)
+- Dataset title: Used-car inventory dataset (original title to confirm)
 - Source URL: to be supplied from original download
 - License / redistribution terms: to be verified from original source
 - Download date / version: to be recorded from the source
