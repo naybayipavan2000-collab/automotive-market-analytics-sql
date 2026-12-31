@@ -1,5 +1,5 @@
 # Standard-library SQLite compatibility test of the 13 read-only queries.
-# Uses synthetic data, not the original CarDekho file.
+# Uses synthetic data, not the original used-car CSV.
 from pathlib import Path
 from collections import Counter
 import sqlite3
