@@ -1,5 +1,5 @@
 -- Synthetic demo only. Run ONCE in a fresh automotive_sql_demo schema.
--- This does NOT contain records from the real CarDekho dataset.
+-- This does NOT contain records from the original used-car dataset.
 CREATE DATABASE IF NOT EXISTS automotive_sql_demo;
 USE automotive_sql_demo;
 
